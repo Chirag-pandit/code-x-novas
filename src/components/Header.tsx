@@ -90,12 +90,12 @@ export default function Header({ currentFlavor }: HeaderProps) {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.6, duration: 0.5 }}
           className="hidden sm:block"
+          whileHover={{ scale: 1.05, y: -2 }}
+          whileTap={{ scale: 0.95 }}
         >
           <Button
             variant="outline"
-            className={`${getButtonStyle()} bg-transparent border-2 px-4 sm:px-6 py-2 lg:px-8 lg:py-3 rounded-xl font-semibold transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm sm:text-base backdrop-blur-sm`}
-            whileHover={{ scale: 1.05, y: -2 }}
-            whileTap={{ scale: 0.95 }}
+            className={`${getButtonStyle()} bg-transparent border-2 px-4 sm:px-6 py-2 lg:px-8 lg:py-3 rounded-xl font-semibold transition-all duration-300 hover:shadow-lg text-sm sm:text-base backdrop-blur-sm`}
           >
             <span className="hidden sm:inline">Order Your Ice-cream</span>
             <span className="sm:hidden">Order</span>
@@ -131,6 +131,8 @@ export default function Header({ currentFlavor }: HeaderProps) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: isMobileMenuOpen ? 1 : 0, y: isMobileMenuOpen ? 0 : 20 }}
             transition={{ delay: 0.4 }}
+            whileHover={{ scale: 1.02, y: -1 }}
+            whileTap={{ scale: 0.98 }}
           >
             <Button
               variant="outline"
